@@ -1,6 +1,6 @@
 # Application Gallery
 
-<img width="800" height="630" alt="PixPin_2026-10-13_14-10-41" src="https://github.com/user-attachments/assets/9c3bf42f-d13c-4fd9-9072-77feb3c308c3" />
+<img width="802" height="632" alt="PixPin_2026-10-13_14-10-2" src="https://github.com/user-attachments/assets/4b5b1def-8542-4445-a44d-078cefedcd96" />
 
 # Linux App Store Gallery
 
